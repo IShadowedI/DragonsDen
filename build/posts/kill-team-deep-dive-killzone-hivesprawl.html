@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+	================================================== -->
+	<title>Kill Team Deep Dive: Killzone Hivesprawl - Dragon's Den</title>
+	<meta charset="utf-8">
+	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="https://cdn.snipcart.com">
+	<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="In the Approved Ops 2026 Tournament Companion we were given a rules for a whole new Killzone: Hivesprawl. This uses the terrain recently produced for 11th edition 40k, which makes sense because Games...">
+	<meta name="author" content="Dragon's Den">
+	<meta name="keywords" content="tabletop, D&amp;D, dungeons and dragons, RPG, streaming, creator tools, Dragon's Den">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="shortcut icon" href="../assets/img/dragon/app/DragonCircleLogo.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="../assets/img/dragon/app/DragonCircleLogo.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="../assets/img/dragon/app/DragonCircleLogo.png">
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<!-- Open Graph / Facebook -->
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://dragonsshadow.com/blog-post.html">
+	<meta property="og:title" content="Dragon's Den — News">
+	<meta property="og:description" content="Tabletop gaming news, creator spotlights, and community updates.">
+	<meta property="og:image" content="https://dragonsshadow.com/assets/img/dragon/app/DragonCircleLogo.png">
+	<meta property="og:site_name" content="Dragon's Den">
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:url" content="https://dragonsshadow.com/blog-post.html">
+	<meta name="twitter:title" content="Dragon's Den — News">
+	<meta name="twitter:description" content="Tabletop gaming news, creator spotlights, and community updates.">
+	<meta name="twitter:image" content="https://dragonsshadow.com/assets/img/dragon/app/DragonCircleLogo.png">
+
+	<!-- Canonical -->
+	<link rel="canonical" href="https://dragonsshadow.com/blog-post.html">
+
+	<!-- Google Web Fonts
+	================================================== -->
+	<link href="https://fonts.googleapis.com/css?family=Rajdhani:300,400,500,600,700" rel="stylesheet">
+
+	<!-- CSS
+	================================================== -->
+	<!-- Vendor CSS -->
+	<link href="../assets/vendor/magnific-popup/css/magnific-popup.css" rel="stylesheet">
+	<link href="../assets/vendor/slick/css/slick.css" rel="stylesheet">
+	<link href="../assets/vendor/nanoscroller/css/nanoscroller.css" rel="stylesheet">
+	<link href="../assets/vendor/fontawesome/css/brands.css" rel="stylesheet">
+
+	<!-- Template CSS-->
+	<link href="../assets/css/style.css?v=1775952328" rel="stylesheet">
+
+	<!-- Dragon Theme CSS -->
+	<link href="../assets/css/dragon.css" rel="stylesheet">
+
+	<!-- Custom CSS-->
+	<link href="../assets/css/custom.css?v=1777482744" rel="stylesheet">
+
+
+	<!-- Snipcart E-Commerce -->
+	<style>
+		/* Dark theme overrides for Snipcart modal */
+		.snipcart-modal__container { z-index: 99999 !important; }
+		.snipcart { --color-default: #fff; --color-alt: rgba(255,255,255,0.7); --borderColor-default: rgba(255,255,255,0.1); --bgColor-default: #13151e; --bgColor-alt: #1a1c28; --bgColor-input: #0e1019; --color-input: #fff; --color-inputLabel: rgba(255,255,255,0.6); --borderColor-input: rgba(255,255,255,0.15); --color-badge: #fff; --bgColor-badge: #8B0000; --color-link: #FF4D4D; --color-link-hover: #ff6b6b; --color-icon: #FF4D4D; --bgColor-buttonPrimary: #8B0000; --bgColor-buttonPrimary-hover: #a00000; --color-buttonPrimary: #fff; --bgColor-buttonSecondary: transparent; --color-buttonSecondary: #FF4D4D; --borderColor-buttonSecondary: #8B0000; --borderColor-buttonSecondary-hover: #FF4D4D; }
+		.snipcart-cart-header { background: #0e1019 !important; }
+		.snipcart-item-line { border-color: rgba(255,255,255,0.06) !important; }
+	</style>
+
+	<!-- Google AdSense -->
+	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492466041818466" crossorigin="anonymous"></script>
+	<link rel="manifest" href="manifest.json">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Kill Team Deep Dive: Killzone Hivesprawl","datePublished":"Tue, 22 Dec 2026 16:00:51 GMT","description":"NotThatHenryC continues his tour through the killzones of Kill Team with Hivesprawl.","publisher":{"@type":"Organization","name":"Dragon's Den"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dragonsshadow.com/posts/kill-team-deep-dive-killzone-hivesprawl.html"}}</script>
+</head>
+
+<body class="preloader-is--active ">
+
+	<div class="site-wrapper site-layout--default">
+
+		<!-- Header
+		================================================== -->
+		<header id="header" class="site-header site-header--bottom">
+		
+			<!-- Logo - Image Based -->
+			<div class="header-logo header-logo--img">
+				<a href="../index.html"><img src="../assets/img/dragon/app/DragonCircleLogo.png" srcset="../assets/img/dragon/app/DragonCircleLogo.png 2x" alt="Dragon's Den"></a>
+			</div>
+			<!-- Logo - Image Based / End -->
+		
+		
+			<!-- Main Navigation -->
+			<nav class="main-nav">
+				<ul class="main-nav__list">
+					<li><a href="../home.html">Home</a></li>
+					<li><a href="../news.html">News</a></li>
+					<li><a href="../shop.html">Shop</a></li>
+					<li><a href="#">Features <span class="main-nav__toggle">&nbsp;</span></a>
+						<div class="main-nav__megamenu">
+							<div class="row">
+								<div class="mega-col mega-col--5">
+									<div class="mega-col__title"><span class="mega-icon"><img src="../assets/img/dragon/app/d20.png" class="mega-icon-img" alt="Projects"></span> Project Pages</div>
+									<ul>
+										<li><a href="../dragon.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/Dragon Horn Logo.png" class="mega-link-icon-img" alt="Dragon"></span>Dragon Social</a></li>
+										<li><a href="../little-grotto.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/GodotImage.png" class="mega-link-icon-img" alt="Little Grotto"></span>Little Grotto</a></li>
+										<li><a href="../shadow-coin.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/ShadowCoinLogo.png" class="mega-link-icon-img" alt="Shadow Coin"></span>Shadow Coin</a></li>
+									</ul>
+								</div>
+								<div class="mega-col mega-col--5">
+									<div class="mega-col__title"><span class="mega-icon"><img src="../assets/img/dragon/app/quill.png" class="mega-icon-img" alt="Creative"></span> Creative Projects</div>
+									<ul>
+										<li><a href="../midnight-coup.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/moon-icon.png" class="mega-link-icon-img" alt="Midnight Coup"></span>Midnight Coup</a></li>
+										<li><a href="../all-the-animals.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/paw-icon.png" class="mega-link-icon-img" alt="All the Animals"></span>All the Animals</a></li>
+										<li><a href="../obsidian-templates.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/gem-icon.png" class="mega-link-icon-img" alt="Obsidian Templates"></span>Obsidian Templates</a></li>
+									</ul>
+								</div>
+								<div class="mega-col mega-col--5">
+									<div class="mega-col__title"><span class="mega-icon"><img src="../assets/img/dragon/app/anvil.png" class="mega-icon-img" alt="Tools"></span> Tools and Utilities</div>
+									<ul>
+										<li><a href="../tools.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/anvil.png" class="mega-link-icon-img" alt="Tools"></span>Tool Suite</a></li>
+										<li><a href="#"><span class="mega-link-icon"><img src="../assets/img/dragon/app/monitor.png" class="mega-link-icon-img" alt="Utilities"></span>Utilities</a></li>
+										<li><a href="../plugins.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/spellbook.png" class="mega-link-icon-img" alt="Plugins"></span>Plugins</a></li>
+										<li><a href="#"><span class="mega-link-icon"><img src="../assets/img/dragon/app/shield.png" class="mega-link-icon-img" alt="Mods"></span>Mods</a></li>
+									</ul>
+								</div>
+								<div class="mega-col mega-col--5">
+									<div class="mega-col__title"><span class="mega-icon"><img src="../assets/img/dragon/app/mana.png" class="mega-icon-img" alt="Community"></span> Community</div>
+									<ul>
+										<li><a href="#"><span class="mega-link-icon"><img src="../assets/img/dragon/app/magnifying-glass-icon.png" class="mega-link-icon-img" alt="Browse"></span>Browse Community Creations</a></li>
+										<li><a href="../plugins-submit.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/teleport.png" class="mega-link-icon-img" alt="Submit Plugin"></span>Submit a Plugin</a></li>
+										<li><a href="#"><span class="mega-link-icon"><img src="../assets/img/dragon/app/edit.png" class="mega-link-icon-img" alt="Submit Mod"></span>Submit a Mod</a></li>
+										<li><a href="#"><span class="mega-link-icon"><img src="../assets/img/dragon/app/scroll.png" class="mega-link-icon-img" alt="Docs"></span>Creation Docs</a></li>
+									</ul>
+								</div>
+								<div class="mega-col mega-col--5">
+									<div class="mega-col__title"><span class="mega-icon"><img src="../assets/img/dragon/app/crystal-ball.png" class="mega-icon-img" alt="Details"></span> Details</div>
+									<ul>
+										<li><a href="../about.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/scroll.png" class="mega-link-icon-img" alt="About"></span>About</a></li>
+										<li><a href="#"><span class="mega-link-icon"><img src="../assets/img/dragon/app/swords.png" class="mega-link-icon-img" alt="Apply"></span>Apply</a></li>
+										<li><a href="../contact.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/inbox-icon.png" class="mega-link-icon-img" alt="Contact"></span>Contact</a></li>
+										<li><a href="../login-register.html"><span class="mega-link-icon"><img src="../assets/img/dragon/app/user-icon.png" class="mega-link-icon-img" alt="Account"></span>Account</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</nav>
+			<!-- Main Navigation / End -->
+		
+			<!-- Header Actions -->
+			<div class="header-actions">
+				<div class="header-top-bar-toggle d-md-none hide">
+					<svg role="img" class="df-icon df-icon--joystick">
+						<use xlink:href="../assets/img/necromancers.svg#joystick"/>
+					</svg>
+					<svg role="img" class="df-icon df-icon--close">
+						<use xlink:href="../assets/img/necromancers.svg#close"/>
+					</svg>
+				</div>
+				<div class="header-social-toggle d-none d-md-block">
+					<svg role="img" class="df-icon df-icon--thumb-up">
+						<use xlink:href="../assets/img/necromancers.svg#thumb-up"/>
+					</svg>
+					<span class="header-social-toggle__plus">&nbsp;</span>
+					<ul class="social-menu social-menu--header">
+						<li><a href="https://www.youtube.com/channel/UC6cBaDPwZoDH5oTpnMd3CRw" target="_blank" rel="noopener"><span class="link-subtitle">YouTube</span>Videos</a></li>
+						<li><a href="https://www.twitch.tv/lshadowedl" target="_blank" rel="noopener"><span class="link-subtitle">Twitch</span>Live</a></li>
+						<li><a href="https://bsky.app/profile/ishadowedi.bsky.social" target="_blank" rel="noopener"><span class="link-subtitle">Bluesky</span>Updates</a></li>
+						<li><a href="https://github.com/IShadowedI" target="_blank" rel="noopener"><span class="link-subtitle">GitHub</span>Projects</a></li>
+					</ul>
+				</div>
+				<div class="header-cart-toggle">
+					<svg role="img" class="df-icon df-icon--bag">
+						<use xlink:href="../assets/img/necromancers.svg#bag"/>
+					</svg>
+					<svg role="img" class="df-icon df-icon--close">
+						<use xlink:href="../assets/img/necromancers.svg#close"/>
+					</svg>
+					<span class="header-cart-toggle__items-count">0</span>
+				</div>
+				<div class="header-search-toggle">
+					<svg role="img" class="df-icon df-icon--search">
+						<use xlink:href="../assets/img/necromancers.svg#search"/>
+					</svg>
+					<svg role="img" class="df-icon df-icon--search-close">
+						<use xlink:href="../assets/img/necromancers.svg#search-close"/>
+					</svg>
+				</div>
+				<div class="header-account hide">
+				<div class="header-account__avatar">
+					<svg role="img" class="df-icon df-icon--account" style="width: 32px; height: 32px; fill: currentColor;">
+						<use xlink:href="../assets/img/necromancers.svg#account"/>
+					</svg>
+				</div>
+				<div class="header-account__body">
+					Welcome!
+					<div class="header-account__name">Guest</div>
+				</div>
+				<div class="header-account__icon">
+					<a href="../login-register.html" title="Sign In / Register">
+						<svg role="img" class="df-icon df-icon--account">
+							<use xlink:href="../assets/img/necromancers.svg#account"/>
+						</svg>
+					</a>
+				</div>
+			</div>
+				<div class="header-menu-toggle">
+					<div class="header-menu-toggle__inner">
+						<span>&nbsp;</span>
+						<span>&nbsp;</span>
+						<span>&nbsp;</span>
+					</div>
+				</div>
+			</div>
+			<!-- Header Actions / End -->
+		</header>
+		<!-- Header / End -->
+
+		<!-- Content
+		================================================== -->
+		<main class="site-content" id="wrapper">
+			<div class="site-content__inner">
+				<div class="site-content__holder">
+					<!-- Post -->
+					<article class="post post--single">
+						<figure class="post__thumbnail">
+							<img src="../assets/img/samples/news-v1-post-img-02.jpg" alt="Kill Team Deep Dive: Killzone Hivesprawl">
+						</figure>
+						<ul class="post__sharing">
+							<li class="post__sharing-item post__sharing-item--menu"><a href="../home.html"><i>&nbsp;</i></a></li>
+							<li class="post__sharing-item"><a href="#" data-social="facebook"></a></li>
+							<li class="post__sharing-item"><a href="#" data-social="twitter"></a></li>
+						</ul>
+						<div class="post__header">
+							<div class="post__cats h6">
+								<span class="color-warning">Wargaming</span>
+							</div>
+							<h2 class="post__title h3">Kill Team Deep Dive: Killzone Hivesprawl</h2>
+							<div class="post__meta">
+								<span class="meta-item meta-item--date">December 22nd, 2026</span>
+								<span class="meta-item meta-item--source">via <a href="https://www.tabletopbattles.com/kill-team-deep-dive-killzone-hivesprawl/" target="_blank" rel="noopener noreferrer">Goonhammer</a></span>
+							</div>
+						</div>
+						<div class="post__body">
+							<p>In the <a href="https://www.warhammer-community.com/en-gb/downloads/kill-team/">Approved Ops 2026 Tournament Companion</a> we were given a rules for a whole new Killzone: Hivesprawl. This uses the terrain recently produced for 11th edition 40k, which makes sense because Games Workshop's shops and independent event organisers will have tons of the stuff.</p>
+
+<p>The available Killzones for Killteam have changed significantly from the 2025 set. We lost Octarius from the previous Tournament Companion as well as both Gallowdark and Bheta Decima from the Approved Ops set. Technically we're down from five "official" map packs to four, though BD was unpopular so it didn't see a lot of play. 24 different maps is plenty of variety still but it means quite a lot of rotation for the physical Killzones that many of us own. I'm a bit sad to see Octarius go as it's a great set of terrain.</p>
+
+<p>Looking ahead, you may well already own a set of Killzone Hivesprawl and shops and TOs certainly do, so we can expect to find ourselves playing on it. In this article I'm going to talk about how to build it, the rules for the different terrain elements and the six maps in the Tournament Companion.</p>
+
+<h2>How to Get Hold of Killzone Hiveswarm</h2>
+<p>There are two ways of getting Hiveswarm - pre-painted or not. I got hold of the pre-painted 40k board, which contains two whole Killzones but costs loads of money and isn't currently available from Games Workshop.</p>
+
+<div class="imageCaption small alignnone"><a href="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-1.png"><img class="wp-image-248045 size-full" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-1.png" alt="Warhammer 40,000 Starter Set"></a> Warhammer 40,000 Starter Set. Credit: Warhammer Community</div>
+<p>Probably the best option right now is to get the 40k starter set, which contains two full 40k Combat patrols, the 40k rulebook and also one full Hiveswarm Killzone. You can then use the models to play 40k, paint them for fun if you somehow have loads of free time or sell them.</p>
+
+<p>You can also buy just the Combat Patrol Battlezone on its own, though that's quite a bit more expensive than our other Killzones so I don't recommend it. You might get a better deal from a 40k player who has a spare set.</p>
+
+<p>If your only option is to buy the Killzone at full price, then my advice is not to get it at all. There are plenty of others that you can buy for less, possibly bundled with some teams like in the current Armageddon set. Volkus and Armageddon are arguably better open boards and Tomb World provides a totally different challenge. So really this is a set to use if you already own it, if you're at an event or if you want the 40k starter set.</p>
+
+<h2>Building Killzone Hivesprawl</h2>
+<p>The pre-painted terrain holds together without any glue and that's really useful. You can swap around parts like the power lines to suit 40k or Kill Team. While I was working on this article I realised I'd got a couple of the upper floors on the wrong ruins, but I could easily swap them around. The instructions are pretty vague on how to assemble the ruins but this is how I think they're supposed to go, based on the Killzone maps.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3168-scaled.jpeg"><img class="size-large wp-image-262919" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-2.jpeg" alt="Killzone Armageddon Manufactorum Ruins. Left to right A, B, C and D"></a> Killzone Armageddon Manufactorum Ruins. Left to right A, B, C and D. Credit: NotThatHenryC</div>
+<p>If you have unpainted terrain then I hear that glue is needed to hold it all together, so you'll want to take care to match it to the map pack. Looking at the images of how they've made it for the combat patrol box it doesn't match my set up above so do be careful.</p>
+
+<p>The other bits are relatively straightforward to build, though again you'll want to check the small L-shaped ruins against the maps here. The two parts of the capacitor Cluster are held together by a tiny wire so be careful not to break that. I've seen some people have used other bits to strengthen it, which is probably a good idea.</p>
+
+<p>I can't offer any suggestions on painting Hivesprawl because I paid a robot to do it.</p>
+
+<h2>Killzone Hivesprawl Rules</h2>
+<p>Hivesprawl's rules are the simplest of any Killzone, with hardly any additions except for a couple of things that zap you if you climb up them.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3149-scaled.jpeg"><img class="size-large wp-image-262917" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-3.jpeg" alt="Killzone Hivesprawl Manufactorum Ruin A"></a> Killzone Hivesprawl Manufactorum Ruin A. Credit: NotThatHenryC</div>
+<p>The four large ruins are mostly Heavy, though the upper rampart is Light. The bit of the upper rampart on this ruin A and a similar smaller bit on ruin C are Exposed and Insignificant, so you can more through it but it doesn't provide cover.</p>
+
+<p>Ruins B, C and D have doors in, of various sizes. These don't block Line of Sight for the purposes of Control Range, meaning operatives can fight&nbsp; and control objectives through them. They don't allow Volkus-style door fights, however, so you'll have to charge into melee if you want to fight. This means it's sometimes possible to position models to prevent enemies being placed within control range at all by being just over 1" from the other side of the door, without leaving room for an enemy to be placed.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3111-scaled.jpeg"><img class="size-large wp-image-262870" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-4.jpeg" alt="Killzone Hivesprawl Light terrain"></a> Killzone Hivesprawl Light terrain. Credit: NotThatHenryC</div>
+<p>There are also four small ruins and some large barricades, all of which are Light with no special rules. The ruins are all under 2" high but the barricades are a bit taller, meaning they'll cost more movement to cross.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3137-scaled.jpeg"><img class="size-large wp-image-262907" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-5.jpeg" alt="Killzone Hivesprawl Light Terrain"></a> Killzone Hivesprawl Light Terrain. Credit: NotThatHenryC</div>
+<p>Some of the Ls are taller than others. Now and then they'll be big enough to block LoS to smaller models.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3109-1-scaled.jpeg"><img class="size-large wp-image-262864" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-6.jpeg" alt="Killzone Hivesprawl Galvanic Pylons, Capacitor Cluster and Generator Shrine"></a> Killzone Hivesprawl Galvanic Pylons, Capacitor Cluster and Generator Shrine. Credit: NotThatHenryC</div>
+<p>The wires between the Pylons are <strong>Ceiling</strong> terrain, preventing very large models from going under them, and the legs are <strong>Heavy</strong>. The Capacitor Cluster is simply&nbsp;<strong>Heavy</strong>. The Generator Shrine is&nbsp;<strong>Heavy</strong> and also&nbsp;<strong>Electrified</strong>, meaning operatives who climb up it take D3+1 damage. It's also really tall and there's nothing at the top, so you're better off going around.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3110-scaled.jpeg"><img class="size-large wp-image-262868" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-7.jpeg" alt="Killzone Hivesprawl Shock Array"></a> Killzone Hivesprawl Shock Array. Credit: NotThatHenryC</div>
+<p>The Shock Array is the other&nbsp;<strong>Electrified</strong> piece of terrain and is also&nbsp;<strong>Obscuring</strong>, which means shots that it's wholly intervening against count as <strong>Obscured</strong>. It doesn't provide cover at all. This thing is about 2.5" tall and fairly long. You'll find it in various annoying locations on the following maps so you may need to cross it occasionally, taking D3+1 damage.</p>
+
+<h2>Killzone Hivesprawl 2026 Approved Ops Maps</h2>
+<p>As usual, we have six maps for Hivesprawl. There are three deploying along the long board edges with 3" Drop Zones and three along the short edges with 4" Drop Zones, which is less than the 6" we were used to in previous seasons.</p>
+
+<p>For 2026 we have maps for three "open" boards: Volkus, Armageddon and Hivesprawl, as well as Tomb World for Close Quarters. Hivesprawl is the most open of the lot with fairly small amounts of Heavy terrain. Shooty teams will be happier here than they are on Volkus.</p>
+
+<p>In the next section I'll show each map from both players' Drop Zones and look at the objectives in a bit more detail. I got quite a long way through taking these before I realised I had the floors&nbsp; for ruins A and D the swapped over. That's probably not a huge issue.</p>
+
+<h3>Map 1</h3>
+<p>This is a fairly symmetrical map with the ruins in the corners, home objectives behind Light terrain and an objective right in the centre of the board, with the Heavy Generator Shrine. There's only very limited Heavy terrain in midfield here.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3113-scaled.jpeg"><img class="size-large wp-image-262871" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-8.jpeg" alt="Killzone Hivesprawl 2026 Map 1"></a> Killzone Hivesprawl 2026 Map 1. Credit: NotThatHenryC</div>
+<p>Here you can deploy in plenty of Heavy terrain but in front of you there's only Light stuff till you reach the central objective. The enemy objective has the Shock Array in front of it, unhelpfully.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3114-scaled.jpeg"><img class="size-large wp-image-262872" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-9.jpeg" alt="Killzone Hivesprawl 2026 Map 1"></a> Killzone Hivesprawl 2026 Map 1. Credit: NotThatHenryC</div>
+<p>From this side you've also got loads of Heavy terrain to deploy behind. Your home objective is behind a tiny Light L-shaped ruin and you'll have to run around some clutter to get to the middle.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3119-scaled.jpeg"><img class="size-large wp-image-262874" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-10.jpeg" alt="Killzone Hivesprawl 2026 Map 1"></a> Killzone Hivesprawl 2026 Map 1. Credit: NotThatHenryC</div>
+<p>This flank has the Heavy Capacitor Array to stage up to at least. The objective on this side is a bit more vulnerable, as a result.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3121-scaled.jpeg"><img class="size-large wp-image-262875" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-11.jpeg" alt="Killzone Hivesprawl - Fortifying your home objective"></a> Killzone Hivesprawl - Fortifying your home objective. Credit: NotThatHenryC</div>
+<p>Though both the "home" objectives are behind Light terrain they're close enough to the Drop Zones to put Heavy Barricades in Control Range. This is recommended for teams without super-conceal. Here's an example of how a Ratling team might use equipment and its own traps to make their home objective very difficult to approach.</p>
+
+<h3>Map 2</h3>
+<p>This is a bit of a better map, featuring <strong>Heavy</strong> terrain in midfield. The center objective just has a <strong>Light</strong> barricade by it though and is overlooked by vantages.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3123-scaled.jpeg"><img class="size-large wp-image-262876" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-12.jpeg" alt="Killzone Hivesprawl 2026 Map 2"></a> Killzone Hivesprawl 2026 Map 2. Credit: NotThatHenryC</div>
+<p>Deployment here isn't great. The pylon on the left gives a couple of models a route to your home objective, which is fine. The ruin in the middle is a bit too far forward, though other terrain should block most lines to operatives behind it and it provides a valuable firing position with cover and good visibility. The capacitor on your right is set back a bit and has no useful cover in front to advance to. You might want to use barricades to improve your options for deployment and staging.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3124-scaled.jpeg"><img class="size-large wp-image-262877" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-13.jpeg" alt="Killzone Hivesprawl 2026 Map 2"></a> Killzone Hivesprawl 2026 Map 2. Credit: NotThatHenryC</div>
+<p>Things look easier from this side. There's&nbsp;<strong>Heavy</strong> terrain across your Drop Zone and you can stage to the central ruins, near to objectives. The ruins on this side of the board are facing the wrong way to provide cover on their vantages, however.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3125-scaled.jpeg"><img class="size-large wp-image-262879" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-14.jpeg" alt="Killzone Hivesprawl 2026 Map 2"></a> Killzone Hivesprawl 2026 Map 2. Credit: NotThatHenryC</div>
+<p>For some reason the brass want this big barricade thing a lot and are prepared to expend a lot of lives to get it.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3126-scaled.jpeg"><img class="size-large wp-image-262896" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-15.jpeg" alt="Killzone Hivesprawl 2026 Map 2"></a> Killzone Hivesprawl 2026 Map 2. Credit: NotThatHenryC</div>
+<p>The two "home" objectives face off down this alley. You should expect this to be full of equipment terrain and various mines at the start, then gradually to fill with bodies.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3127-scaled.jpeg"><img class="size-large wp-image-262897" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-16.jpeg" alt="Killzone Hivesprawl 2026 Map 2"></a> Killzone Hivesprawl 2026 Map 2. Credit: NotThatHenryC</div>
+<p>Over here there's nothing. A few operatives will probably lurk around here, hoping nobody notices them letting off flares and stuff.</p>
+
+<h3>Map 3</h3>
+<p>Oh great. Now they want us to capture the Shock Array. Both sides would need to drop a light or portable barricade there to get any kind of cover here, though of course plenty of teams can get r</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3129-scaled.jpeg"><img class="size-large wp-image-262899" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-17.jpeg" alt="Killzone Hivesprawl 2026 Map 3"></a> Killzone Hivesprawl 2026 Map 3. Credit: NotThatHenryC</div>
+<p>Deployment here is mostly between the capacitor on the left and ruin on the right, which has a useful door to run through. I'm not sure if models would be safe behind the central barricade, though it might hide short ones. Staging is a bit tricky with only the ruin in midfield and then the pylon and generator in midfield. The ruin on the right has a better vantage than it first seems, with a side wall providing cover against all the other vantages.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3131-scaled.jpeg"><img class="wp-image-262901 size-large" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-18.jpeg" alt="Killzone Hivesprawl 2026 Map 3"></a> Killzone Hivesprawl 2026 Map 3. Credit: NotThatHenryC</div>
+<p>You'll be deploying behind the <strong>Heavy</strong> terrain on the flanks here rather than behind those tiny <strong>Light</strong> Ls. The central ruin is the most obvious place to stage to, though you also have the option of a short step forward along the left-hand pylon, which could get you within a Reposition of the central objective. There's also the generator shrine on your left and pylon on the right, so operatives can infiltrate forward through several routes.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3133-scaled.jpeg"><img class="size-large wp-image-262903" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-19.jpeg" alt="Killzone Hivesprawl 2026 Map 3"></a> Killzone Hivesprawl 2026 Map 3. Credit: NotThatHenryC</div>
+<p>These objectives are extremely close together so violence in this area is all but guaranteed. The two ruins in the middle are just over 4" apart, so operatives won't be able to jump between them.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3132-scaled.jpeg"><img class="size-large wp-image-262902" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-20.jpeg" alt="Killzone Hivesprawl 2026 Map 3"></a> Killzone Hivesprawl 2026 Map 3. Credit: NotThatHenryC</div>
+<p>Here's the shock array and not a lot to hide behind on the way to it. If you get a barricade there then your operatives might be quite well protected even if they're valid targets, if they get cover and obscuring from the shock array. Loads of teams and operatives have abilities to negate obscuring though, so you won't always be safe.</p>
+
+<h3>Map 4</h3>
+<p>This is the first of the maps where we deploy on the short edges. The change here is that we have 4" deployment zones instead of 6" we had last year, so our teams are 4" further apart than we're used to. That leaves us a long distance to travel and not a lot of Cover on the way.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3134-scaled.jpeg"><img class="size-large wp-image-262904" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-21.jpeg" alt="Killzone Hivesprawl 2026 Map 4"></a> Killzone Hivesprawl 2026 Map 4. Credit: NotThatHenryC</div>
+<p>From this side you've got a couple of big Heavy pieces to hide behind but the only easy place to stage to is the pylon by your objective, which isn't enough for a team. Even if you have super-conceal that only gives you one more little L to hide behind. There's the shock array of course, which could be useful if the enemy's shooting isn't great. Perhaps you could tempt enemies to switch to engage to take obscured shots at a Gravis marine or something, but beware that many teams now have tools to ignore obscuring.</p>
+
+<p>It's useful that your own objective is within reach of both the others. You can reach the midline objective easily from there but don't have to worry too much about enemies staging that way.</p>
+
+<p>The advantage this side has is the ruin on the right, just before the half way line. If you can get to this it will provide a commanding view over all three objectives as well as the other vantages, none of which provide cover against it. The challenge is covering the distance to reach this, which is probably going to require you to drop a heavy barricade along the way. Maybe a ladder, too. You have access to the enemy objective via the door in this ruin too.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3135-scaled.jpeg"><img class="size-large wp-image-262905" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-22.jpeg" alt="Killzone Hivesprawl 2026 Map 4"></a> Killzone Hivesprawl 2026 Map 4. Credit: NotThatHenryC</div>
+<p>From this side you also have a couple of Heavy pieces but now a great big Ruin perfectly positioned on the right to stage up to. You can divide your force between the ruin on the right and the pylon, threatening all three objectives.</p>
+
+<p>The vantages on this side arn't great as anyone up there will have their cover uselessly behind them. The Light terrain on this map isn't quite as bad as it first seems, as anyone with ambitions to be a sniper here is likely to take a lot of return fire.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3136-scaled-e1797604331802.jpeg"><img class="size-large wp-image-262906" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-23.jpeg" alt="Killzone Hivesprawl 2026 Map 4"></a> Killzone Hivesprawl 2026 Map 4. Credit: NotThatHenryC</div>
+<p>Looking along the midfield you can see that the two "home" objectives are quite close together. The position of the pylons here means that anyone coming from the enemy direction will have to advance past the start of the pylon's leg and the cover it provides. Over on the other side is the central objective and the little Light ruin that is apparently so important. Good luck to operatives sent that way.</p>
+
+<h3>Map 5</h3>
+<p>On this map we have a relatively generous amount of Heavy terrain in the midfield. The ruins are around the edges. The unusual thing here is having the centreline objective separated from the others by the shock array and some bigger stuff. The ability, or willingness, to cross the shock array will be a major advantage here. Otherwise the game may more or less split into two.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3139-scaled.jpeg"><img class="size-large wp-image-262908" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-24.jpeg" alt="Killzone Hivesprawl 2026 Map 5"></a> Killzone Hivesprawl 2026 Map 5. Credit: NotThatHenryC</div>
+<p>You can deploy here behind the two ruins, though the one on the left is a bit in front of your DZ so models behind it will be out of sight at first but not in cover. The left vantage has great cover but models up there might not see very much as there's a lot of Heavy terrain in front of them. The right hand ruin overlooks the central objective but no cover against opposing vantages. Operatives on there might be obscured by the pylons in midfield.</p>
+
+<p>Staging is okay to the capacitor cluster and pylon, which gives access to the central objective. The Light ruin by the central objective is overlooked only by a ruin with no cover on the right and is obscured from the one on the left.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3140-scaled.jpeg"><img class="size-large wp-image-262909" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-25.jpeg" alt="Killzone Hivesprawl 2026 Map 5"></a> Killzone Hivesprawl 2026 Map 5. Credit: NotThatHenryC</div>
+<p>Once again we have two <strong>Heavy</strong> ruins to deploy behind. The one on the right is too far forward to provide cover though, so make sure anyone there is properly out of sight. It provides a decent sniper position or one model with cover, but remember that the part of the rampart on the left is <strong>Exposed</strong>.</p>
+
+<p>Staging is ok for small teams to the pylon and generator shrine. Those provide pretty limited protection for larger teams though so they'll want to drop a heavy barricade or something.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3142-scaled.jpeg"><img class="size-large wp-image-262911" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-26.jpeg" alt="Killzone Hivesprawl 2026 Map 5"></a> Killzone Hivesprawl 2026 Map 6. Credit: NotThatHenryC</div>
+<p>The midline objective is split from the others by a wall made from the shock array, pylon and generator shrine. There's also no cover within control range, meaning you'll have to either deploy a light barricade or aggressively cross to use the one on the far side. If you're doing that, the one on the left in the image above will protect operatives marginally better. They can stand at the corner and get a cover line protecting them from the side a bit.</p>
+
+<h3>Map 6</h3>
+<p>Our last Hivesprawl map is another short-edge deployment one. This features a couple of the big ruins in midfield, forming a large central structure, with the shock generator in the middle of it. All three objectives are nearby.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3143-scaled.jpeg"><img class="size-large wp-image-262912" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-27.jpeg" alt="Killzone Hivesprawl 2026 Map 6"></a> Killzone Hivesprawl 2026 Map 6. Credit: NotThatHenryC</div>
+<p>Deployment is easy enough here with the pylon and ruin to hide behind. The ruin even has a useful door to run through if you want. You can stage to the two Light features with a Reposition or use a Reposition and Dash to reach the capacitor and central ruin.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3144-scaled.jpeg"><img class="size-large wp-image-262913" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-28.jpeg" alt="Killzone Hivesprawl 2026 Map 6"></a> Killzone Hivesprawl 2026 Map 6. Credit: NotThatHenryC</div>
+<p>Deployment here isn't too bad, with the ruin and pylon on the right. You might be ok behind the light barricade on the left as models there might be obscured from anyone on vantages opposite. Staging is a bit limited with a narrow face of the central ruin and the generator shrine providing two Heavy positions and several Light bits and pieces around the place.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3145-scaled.jpeg"><img class="size-large wp-image-262914" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-29.jpeg" alt="Killzone Hivesprawl 2026 Map 6"></a> Killzone Hivesprawl 2026 Map 6. Credit: NotThatHenryC</div>
+<p>The midline objective is off by itself between two bits of Heavy cover. As with map 5, you have to go past it to find cover, in enemy territory. You could put a light barricade in the middle between the two Heavy things as operatives behind it would be in cover and obscured, even if they were valid targets.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3146-scaled.jpeg"><img class="size-large wp-image-262915" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-30.jpeg" alt="Killzone Hivesprawl 2026 Map 6"></a> Killzone Hivesprawl 2026 Map 6. Credit: NotThatHenryC</div>
+<p>Here's the central ruin complex, with the shock array right in the middle of it. The gaps to the side of the array are too small for any models to fit through, though the two ruins are close enough that you could jump between them. Your operatives would probably look quite cinematic jumping about above the shock array but it's probably more sensible to just go around. I wouldn't be surprised if there were games where nobody went inside the central structure.</p>
+
+<div class="imageCaption small alignnone"><a href="https://assets.tabletopbattles.com/wp-content/uploads/2026/12/IMG_3147-scaled.jpeg"><img class="size-large wp-image-262916" src="../assets/img/news/kill-team-deep-dive-killzone-hivesprawl-31.jpeg" alt="Killzone Hivesprawl 2026 Map 6"></a> Killzone Hivesprawl 2026 Map 6. Credit: NotThatHenryC</div>
+<p>This shows the relationship between the three objectives. They're all pretty close together with lots of heavy terrain around. This map favours melee and short-ranged teams more than most of the other Hivesprawl ones.</p>
+
+<h2>Final Thoughts</h2>
+<p>The great thing about Hivesprawl is that it makes Kill Team more accessible. Now, loads of 40k players are going to find that they own a Killzone, which is otherwise one of the barriers to getting started in the game. This is a game where our terrain costs more and takes longer to paint than our "armies", but not if you've already got it.</p>
+
+<p>Hopefully this will mean more people playing, more teams being killed and more fun all round. Games Workshop haven't done this entirely out of the goodness of their hearts of course. I'm sure they'll sell a few starter sets, both for 40k and Kill Team, thanks to this.</p>
+
+<p>I don't know if it's my favourite Killzone. There's probably a shortage of Heavy terrain, affecting some maps more than others. Maybe they should have made the bigger barricades count as Heavy instead of Light, though that would require redrawing the maps and might tip the balance the other way. Melee teams could have trouble getting across here.</p>
+
+<p>The Heavy terrain elements here are pretty small, which makes staging difficult. These maps are not friendly to melee hordes, who won't be able to hide very many operatives behind Heavy terrain as they advance. Everyone will find their routes pretty limited, though teams with super-conceal will have an easier time. Actually the vantages are often quite exposed, so anyone picking on people behind Light terrain will probably get shot back.</p>
+
+<p>More positive is that there aren't really any special rules to learn apart from the Shock Array, where really the rule is "don't climb up this". That's ideal for the Killzone tha tmay become a lot of people's first experience of Kill Team.</p>
+
+<p>I don't know why it's called Hivesprawl when it's in a desert, but that's probably not the biggest issue here. I hope this deep dive has been useful and I'd welcome any feedback. Good hunting everyone.</p>
+
+<i>Have any questions or feedback? Drop us a note in the comments below or email us at </i><a href="mailto:contact@goonhammer.com"><b><i>contact@tabletopbattles.com</i></b></a><i>. Want articles like this linked in your inbox every Monday morning? Sign up for </i><a href="https://www.tabletopbattles.com/newsletter/"><b><i>our newsletter</i></b></a><i>. And don't forget that you can </i><a href="https://www.patreon.com/goonhammer"><b><i>support us on Patreon</i></b></a><i> for backer rewards like early video content, Administratum access, an ad-free experience on our website, and subscriber-only content covering competitive Warhammer 40K!</i>
+							<div class="spacer"></div>
+							<p class="text-small"><em>Originally published on <a href="https://www.tabletopbattles.com/kill-team-deep-dive-killzone-hivesprawl/" target="_blank" rel="noopener noreferrer">Goonhammer</a>.</em></p>
+						</div>
+					</article>
+					<!-- Post / End -->
+					
+					<div class="ds-comments" id="user-comments">
+						<h4 class="ds-comments__title">Leave a Comment</h4>
+						<script src="https://giscus.app/client.js"
+							data-repo="IShadowedI/Website"
+							data-repo-id="R_kgDOSA7yEg"
+							data-category="Comments"
+							data-category-id="DIC_kwDOSA7yEs4C6yFb"
+							data-mapping="pathname"
+							data-strict="0"
+							data-reactions-enabled="1"
+							data-emit-metadata="0"
+							data-input-position="bottom"
+							data-theme="preferred_color_scheme"
+							data-lang="en"
+							data-loading="lazy"
+							crossorigin="anonymous"
+							async>
+						</script>
+					</div>
+					<div class="ds-comments" id="user-comments">
+						<h4 class="ds-comments__title">Leave a Comment</h4>
+						<script src="https://giscus.app/client.js"
+							data-repo="IShadowedI/Website"
+							data-repo-id=""
+							data-category="Article Comments"
+							data-category-id=""
+							data-mapping="pathname"
+							data-strict="0"
+							data-reactions-enabled="1"
+							data-emit-metadata="0"
+							data-input-position="top"
+							data-theme="dark_dimmed"
+							data-lang="en"
+							data-loading="lazy"
+							crossorigin="anonymous"
+							async>
+						</script>
+					</div>
+				</div>
+			</div>
+		
+<!-- Ad: Multiplex Horizontal -->
+<div class="ds-ad-unit ds-ad-unit--multiplex">
+  <ins class="adsbygoogle" style="display:block"
+    data-ad-format="autorelaxed"
+    data-ad-client="ca-pub-5492466041818466" data-ad-slot="4177776122"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+		</main>
+		
+
+		<!-- Overlay -->
+		<div class="site-overlay"></div>
+		<!-- Overlay / End -->
+
+		<!-- Cart Panel -->
+		<div class="cart-panel">
+			<h4 class="cart-panel__title text-white">Shopping Cart (<span class="cart-panel__items-count">0</span>)</h4>
+			<div class="cart-panel__content">
+				<div class="table-responsive">
+					<table class="table shop-table">
+						<thead>
+							<tr>
+								<th class="product__info">Product</th>
+								<th class="product__quantity">Quantity</th>
+								<th class="product__total">Total</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td colspan="4" class="text-center" style="padding: 30px 0; color: #6c757d; border: none;">
+									<p style="margin: 0; font-size: 14px;">Your cart is empty.</p>
+									<a href="../shop.html" class="btn btn-primary btn-sm" style="margin-top: 10px;">Browse the Shop</a>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<div class="cart-panel__totals">
+					<div class="table-responsive">
+						<table class="table">
+							<tfoot>
+								<tr class="cart-panel__subtotal">
+									<th>Cart Subtotal</th>
+									<td>
+										<span class="amount"><span class="amount-currency">$</span>0.00</span>
+									</td>
+								</tr>
+								<tr class="cart-panel__order-total">
+									<th>Cart Total</th>
+									<td><span class="amount"><span class="amount-currency">$</span>0.00</span></td>
+								</tr>
+								</tfoot>
+						</table>
+						<a href="../shop.html" class="btn btn-primary">Browse the Shop</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Cart Panel / End -->
+		<!-- Search Panel -->
+		<div class="search-panel">
+			<div class="search-panel__content">
+				<form action="#" id="header-search-form" class="search-form search-form--header">
+					<input type="text" class="form-control" value="" placeholder="What are you looking for...?">
+				</form>
+				<span>Write what you are looking for, choose the filters and press enter to begin your search!</span>
+			</div>
+		</div>
+		<!-- Search Panel / End -->
+		<!-- Menu Panel -->
+		<div class="menu-panel">
+			<ul class="menu-panel__mobile-bar list-unstyled d-md-none">
+				<li class="mobile-bar-item">
+					<a class="mobile-bar-item__header collapsed" data-toggle="collapse" href="#mobile_collapse_1" role="button" aria-expanded="false" aria-controls="mobile_collapse_1">
+						Main Links
+						<span class="main-nav__toggle">&nbsp;</span>
+					</a>
+					<div id="mobile_collapse_1" class="collapse mobile-bar-item__body">
+						<!-- Mobile Navigation -->
+						<nav class="mobile-nav">
+							<ul class="mobile-nav__list">
+<li>
+									<a href="../home.html">Home</a>
+								</li>
+								<li>
+									<a href="../news.html">News</a>
+								</li>
+								<li>
+									<a href="../shop.html">Shop</a>
+								</li>
+								<li>
+									<a href="#">Project Pages</a>
+									<ul class="mobile-nav__sub">
+										<li><a href="../dragon.html">Dragon Social</a></li>
+										<li><a href="../little-grotto.html">Little Grotto</a></li>
+										<li><a href="../shadow-coin.html">Shadow Coin</a></li>
+									</ul>
+								</li>
+								<li>
+									<a href="#">Creative Projects</a>
+									<ul class="mobile-nav__sub">
+										<li><a href="../midnight-coup.html">Midnight Coup</a></li>
+										<li><a href="../all-the-animals.html">All the Animals</a></li>
+										<li><a href="../obsidian-templates.html">Obsidian Templates</a></li>
+									</ul>
+								</li>
+								<li>
+									<a href="#">Tools and Utilities</a>
+									<ul class="mobile-nav__sub">
+										<li><a href="../tools.html">Tool Suite</a></li>
+										<li><a href="#">Utilities</a></li>
+										<li><a href="../plugins.html">Plugins</a></li>
+										<li><a href="#">Mods</a></li>
+									</ul>
+								</li>
+								<li>
+									<a href="#">Community</a>
+									<ul class="mobile-nav__sub">
+										<li><a href="#">Browse Community Creations</a></li>
+										<li><a href="../plugins-submit.html">Submit a Plugin</a></li>
+										<li><a href="#">Submit a Mod</a></li>
+										<li><a href="#">Creation Docs</a></li>
+									</ul>
+								</li>
+								<li>
+									<a href="#">Details</a>
+									<ul class="mobile-nav__sub">
+										<li><a href="../about.html">About</a></li>
+										<li><a href="#">Apply</a></li>
+										<li><a href="../contact.html">Contact</a></li>
+										<li><a href="../login-register.html">Account</a></li>
+									</ul>
+								</li>
+							</ul>
+									</nav>
+									<!-- Mobile Navigation / End -->
+					</div>
+				</li>
+				<li class="mobile-bar-item">
+					<a class="mobile-bar-item__header collapsed" data-toggle="collapse" href="#mobile_collapse_2" role="button" aria-expanded="false" aria-controls="mobile_collapse_2">
+						Social Links
+						<span class="main-nav__toggle">&nbsp;</span>
+					</a>
+					<div id="mobile_collapse_2" class="collapse mobile-bar-item__body">
+						<ul class="social-menu social-menu--mobile-bar">
+							<li><a href="https://www.youtube.com/channel/UC6cBaDPwZoDH5oTpnMd3CRw" target="_blank" rel="noopener" data-social="youtube"><span>YouTube</span></a></li>
+							<li><a href="https://www.twitch.tv/lshadowedl" target="_blank" rel="noopener" data-social="twitch"><span>Twitch</span></a></li>
+							<li><a href="https://github.com/IShadowedI" target="_blank" rel="noopener" data-social="github"><span>GitHub</span></a></li>
+							<li><a href="https://bsky.app/profile/ishadowedi.bsky.social" target="_blank" rel="noopener" data-social="bluesky"><span>Bluesky</span></a></li>
+							<li><a href="https://www.tiktok.com/@ishadowedi" target="_blank" rel="noopener" data-social="tiktok"><span>TikTok</span></a></li>
+							<li><a href="https://www.curseforge.com/members/lshadowedl/projects" target="_blank" rel="noopener" data-social="curseforge"><span>CurseForge</span></a></li>
+						</ul>
+					</div>
+				</li>
+				<li class="mobile-bar-item mobile-bar-item--info">
+					<a class="mobile-bar-item__header collapsed" data-toggle="collapse" href="#mobile_collapse_3" role="button" aria-expanded="false" aria-controls="mobile_collapse_3">
+						Get in Touch!
+						<span class="main-nav__toggle">&nbsp;</span>
+					</a>
+					<div id="mobile_collapse_3" class="collapse mobile-bar-item__body">
+						<div class="mobile-bar-item__inner">
+							<ul class="list-unstyled">
+								<li class="info-box">
+									<div class="info-box__label">Socials Hub</div>
+									<div class="info-box__content"><a href="https://shadoweds.carrd.co/" target="_blank" rel="noopener">shadoweds.carrd.co</a></div>
+								</li>
+								<li class="info-box">
+									<div class="info-box__label">General inquiries</div>
+									<div class="info-box__content"><a href="mailto:inquiries@dragonsshadow.com">inquiries<span class="color-primary">@</span>dragonsshadow.com</a></div>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="mobile-bar-item mobile-bar-item--partners">
+					<a id="mobile_collapse_4h" class="mobile-bar-item__header collapsed" data-toggle="collapse" href="#mobile_collapse_4" role="button" aria-expanded="false" aria-controls="mobile_collapse_4">
+						Our Partners
+						<span class="main-nav__toggle">&nbsp;</span>
+					</a>
+					<div id="mobile_collapse_4" class="collapse mobile-bar-item__body">
+						<div class="mobile-bar-item__inner">
+							<ul class="widget-partners-mobile-carousel">
+								<li>
+									<img src="../assets/img/samples/partner-carousel-img-01.png" alt="">
+								</li>
+								<li>
+									<img src="../assets/img/samples/partner-carousel-img-02.png" alt="">
+								</li>
+								<li>
+									<img src="../assets/img/samples/partner-carousel-img-03.png" alt="">
+								</li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="mobile-bar-item">
+					<a class="mobile-bar-item__header" href="../shop-account-settings.html">
+						Account Settings
+					</a>
+				</li>
+				<li class="mobile-bar-item">
+					<a class="mobile-bar-item__header" href="../login-register.html">
+						Logout
+					</a>
+				</li>
+			</ul>
+			<div class="menu-panel__top-bar">
+				<div class="top-bar-filter">
+					<label class="top-bar-filter__label">Competitions</label>
+					<select class="cs-select">
+						<option value="all" selected>All Competitions</option>
+						<option value="x2018">Xenowatch 2018 Tournament</option>
+						<option value="xwleague">Xenowatch West League</option>
+						<option value="xeleague">Xenowatch East League</option>
+						<option value="xusacup">Xenowatch USA Cup</option>
+					</select>
+				</div>
+				<ul class="top-bar-carousel">
+					<li class="top-bar-carousel__headline x2018">
+						<span>Xenowatch 2018 Tournament</span>
+					</li>
+					<li class="top-bar-carousel__item x2018">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">2</span>
+									</div>
+									<div class="match-result match-result--live">
+										<span class="match-result__label">25:42</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-2" role="group">
+											<img src="../assets/img/samples/logo-rhinos-30.png" srcset="../assets/img/samples/logo-rhinos-30@2x.png 2x" alt="RRH Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">RRH</div>
+												<div class="match-team__country ">JPN</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/12</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item x2018">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-5" role="group">
+											<img src="../assets/img/samples/logo-eagles-30.png" srcset="../assets/img/samples/logo-eagles-30@2x.png 2x" alt="FEG Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">FEG</div>
+												<div class="match-team__country ">FRA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">4</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/09</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item x2018">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-3" role="group">
+											<img src="../assets/img/samples/logo-bulls-30.png" srcset="../assets/img/samples/logo-bulls-30@2x.png 2x" alt="AGB Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">AGB</div>
+												<div class="match-team__country ">SPA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/05</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item x2018">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-4" role="group">
+											<img src="../assets/img/samples/logo-panthers-30.png" srcset="../assets/img/samples/logo-panthers-30@2x.png 2x" alt="ICP Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">ICP</div>
+												<div class="match-team__country ">POR</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">0</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">5</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/02</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+		
+		
+					<li class="top-bar-carousel__headline xwleague">
+						<span>Xenowatch West League</span>
+					</li>
+					<li class="top-bar-carousel__item xwleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result match-result--live">
+										<span class="match-result__label">12:33</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-2" role="group">
+											<img src="../assets/img/samples/logo-rhinos-30.png" srcset="../assets/img/samples/logo-rhinos-30@2x.png 2x" alt="RRH Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">RRH</div>
+												<div class="match-team__country ">JPN</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">0</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/12</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xwleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-4" role="group">
+											<img src="../assets/img/samples/logo-panthers-30.png" srcset="../assets/img/samples/logo-panthers-30@2x.png 2x" alt="ICP Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">ICP</div>
+												<div class="match-team__country ">POR</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">0</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/07</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xwleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-5" role="group">
+											<img src="../assets/img/samples/logo-eagles-30.png" srcset="../assets/img/samples/logo-eagles-30@2x.png 2x" alt="FEG Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">FEG</div>
+												<div class="match-team__country ">FRA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">5</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">2</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/04</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xwleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-3" role="group">
+											<img src="../assets/img/samples/logo-bulls-30.png" srcset="../assets/img/samples/logo-bulls-30@2x.png 2x" alt="AGB Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">AGB</div>
+												<div class="match-team__country ">SPA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">01/03</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+		
+		
+					<li class="top-bar-carousel__headline xeleague">
+						<span>Xenowatch East League</span>
+					</li>
+					<li class="top-bar-carousel__item xeleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">4</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-2" role="group">
+											<img src="../assets/img/samples/logo-rhinos-30.png" srcset="../assets/img/samples/logo-rhinos-30@2x.png 2x" alt="RRH Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">RRH</div>
+												<div class="match-team__country ">JPN</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">12/18</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xeleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">4</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-3" role="group">
+											<img src="../assets/img/samples/logo-bulls-30.png" srcset="../assets/img/samples/logo-bulls-30@2x.png 2x" alt="AGB Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">AGB</div>
+												<div class="match-team__country ">SPA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">12/11</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xeleague">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-4" role="group">
+											<img src="../assets/img/samples/logo-panthers-30.png" srcset="../assets/img/samples/logo-panthers-30@2x.png 2x" alt="ICP Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">ICP</div>
+												<div class="match-team__country ">POR</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">0</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">2</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">12/09</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+		
+		
+					<li class="top-bar-carousel__headline xusacup">
+						<span>Xenowatch USA Cup</span>
+					</li>
+					<li class="top-bar-carousel__item xusacup">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-3" role="group">
+											<img src="../assets/img/samples/logo-bulls-30.png" srcset="../assets/img/samples/logo-bulls-30@2x.png 2x" alt="AGB Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">AGB</div>
+												<div class="match-team__country ">SPA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">11/17</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xusacup">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-5" role="group">
+											<img src="../assets/img/samples/logo-eagles-30.png" srcset="../assets/img/samples/logo-eagles-30@2x.png 2x" alt="FEG Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">FEG</div>
+												<div class="match-team__country ">FRA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">2</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">1</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">11/11</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="top-bar-carousel__item xusacup">
+						<div class="match-score-inline">
+							<div class="match-score-inline__body">
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-4" role="group">
+											<img src="../assets/img/samples/logo-panthers-30.png" srcset="../assets/img/samples/logo-panthers-30@2x.png 2x" alt="ICP Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">ICP</div>
+												<div class="match-team__country ">POR</div>
+										</figcaption>
+									</figure>
+									<div class="match-result match-result--winner-right">
+										<span class="match-result__score">3</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">Final</span>
+									</div>
+								</div>
+								<div class="match-score-inline__body-inner">
+									<figure class="match-team" role="group">
+										<figure class="match-team-logo match-team-logo--team-1" role="group">
+											<img src="../assets/img/samples/logo-necromancers-30.png" srcset="../assets/img/samples/logo-necromancers-30@2x.png 2x" alt="NCR Logo">
+										</figure>
+										<figcaption>
+											<div class="match-team__name">NCR</div>
+												<div class="match-team__country ">USA</div>
+										</figcaption>
+									</figure>
+									<div class="match-result">
+										<span class="match-result__score">2</span>
+									</div>
+									<div class="match-result">
+										<span class="match-result__label">11/06</span>
+									</div>
+								</div>
+							</div>
+							<div class="match-score-inline__footer">
+								<ul class="match-stats-links">
+									<li>
+										<a href="../matches-overview-1.html">
+											<svg role="img" class="df-icon df-icon--overview">
+												<use xlink:href="../assets/img/necromancers.svg#overview"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-stats-1.html">
+											<svg role="img" class="df-icon df-icon--stats">
+												<use xlink:href="../assets/img/necromancers.svg#stats"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-lineups-1.html">
+											<svg role="img" class="df-icon df-icon--lineups">
+												<use xlink:href="../assets/img/necromancers.svg#lineups"/>
+											</svg>
+										</a>
+									</li>
+									<li>
+										<a href="../matches-replay.html">
+											<svg role="img" class="df-icon df-icon--replay">
+												<use xlink:href="../assets/img/necromancers.svg#replay"/>
+											</svg>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</div>
+			<div class="menu-panel__content d-none d-md-flex">
+				<div class="menu-panel__navigation">
+					<div id="dl-menu" class="dl-menuwrapper">
+						<!-- <button class="dl-trigger">Open Menu</button> -->
+						<ul class="dl-menu dl-menuopen">
+							<li class="">
+								<a href="../home.html">Home</a>
+							</li>
+							<li class="">
+								<a href="../team-selection-2.html">Teams</a>
+								<ul class="dl-submenu">
+									<li class="">
+										<a href="#">Our Roster</a>
+										<ul class="dl-submenu">
+											<li class=""><a href="../team-selection-1.html">Roster Grid</a></li>
+											<li class=""><a href="../team-selection-2.html">Roster Cards</a></li>
+											<li class=""><a href="../team-selection-3.html">Roster List</a></li>
+											<li class=""><a href="../team-selection-4.html">Roster Compact</a></li>
+										</ul>
+									</li>
+									<li class="">
+										<a href="../team-overview.html">Team Overview</a>
+										<ul class="dl-submenu">
+											<li class=""><a href="../team-overview.html">Team Profile</a></li>
+											<li class=""><a href="../team-overview-2.html">Team Stats</a></li>
+										</ul>
+									</li>
+									<li class=""><a href="../team-player-1.html">Player Profile</a></li>
+									<li class=""><a href="../management-and-staff.html">Management & Staff</a></li>
+									<li class=""><a href="../staff-member.html">Staff Member<span class="badge badge-danger">New</span></a></li>
+								</ul>
+							</li>
+							<li class=""><a href="#">Matches</a>
+								<ul class="dl-submenu">
+									<li class=""><a href="../matches-scores.html">Results</a></li>
+									<li class=""><a href="../matches-upcoming.html">Upcoming Matches</a></li>
+									<li class=""><a href="../matches-standings.html">Standings</a></li>
+									<li class=""><a href="#">Match Stats</a>
+										<ul class="dl-submenu">
+											<li class=""><a href="../matches-stats-1.html">Game Stats</a></li>
+											<li class=""><a href="../matches-stats-2.html">Round Stats</a></li>
+											<li class=""><a href="../matches-stats-3.html">Player Stats</a></li>
+										</ul>
+									</li>
+									<li class="">
+										<a href="#">Match Lineups</a>
+										<ul class="dl-submenu">
+											<li class=""><a href="../matches-lineups-1.html">Lineups Grid</a></li>
+											<li class=""><a href="../matches-lineups-2.html">Lineups Detail</a></li>
+											<li class=""><a href="../matches-lineups-3.html">Lineups Compare</a></li>
+										</ul>
+									</li>
+									<li class=""><a href="#">Match Overviews</a>
+										<ul class="dl-submenu">
+											<li class=""><a href="../matches-overview-1.html">Match Summary</a></li>
+											<li class=""><a href="../matches-overview-2.html">Match Detail</a></li>
+										</ul>
+									</li>
+									<li class=""><a href="../matches-replay.html">Match Replay</a></li>
+								</ul>
+							</li>
+							<li class="">
+								<a href="../news.html">News</a>
+							</li>
+							<li>
+								<a href="#">Features</a>
+								<ul class="dl-submenu dl-megamenu">
+									<div class="row">
+										<ul class="col-md-6 col-lg-3">
+											<li><strong>Project Pages</strong></li>
+											<li><a href="../dragon.html">Dragon Social</a></li>
+											<li><a href="../little-grotto.html">Little Grotto</a></li>
+											<li><a href="../shadow-coin.html">Shadow Coin</a></li>
+										</ul>
+										<ul class="col-md-6 col-lg-3">
+											<li><strong>Tools and Utilities</strong></li>
+											<li><a href="../tools.html">Tool Suite</a></li>
+											<li><a href="#">Utilities</a></li>
+											<li><a href="../plugins.html">Plugins</a></li>
+											<li><a href="#">Mods</a></li>
+										</ul>
+										<ul class="col-md-6 col-lg-3">
+											<li><strong>Community</strong></li>
+											<li><a href="#">Browse Community Creations</a></li>
+											<li><a href="../plugins-submit.html">Submit a Plugin</a></li>
+											<li><a href="#">Submit a Mod</a></li>
+											<li><a href="#">Creation Docs</a></li>
+										</ul>
+										<ul class="col-md-6 col-lg-3">
+											<li><strong>Details</strong></li>
+											<li><a href="../about.html">About</a></li>
+											<li><a href="#">Apply</a></li>
+											<li><a href="../contact.html">Contact</a></li>
+											<li><a href="../login-register.html">Account</a></li>
+										</ul>
+									</div>
+								</ul>
+							</li>
+							<li class="">
+								<a href="../shop.html">Shop</a>
+								<ul class="dl-submenu">
+									<li class=""><a href="../shop.html">Merch Store</a></li>
+									<li class=""><a href="../shop-2.html">Shop Grid</a></li>
+									<li class=""><a href="../shop-product.html">Product Details</a></li>
+									<li class=""><a href="../shop-checkout.html">Checkout</a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="menu-panel__widget-area">
+					<div class="row">
+						<div class="col-md-12 col-lg-6 col-xl-5">
+							<!-- Widget: About Shadow -->
+							<section class="widget widget-text">
+								<h5 class="widget__title">About IShadowedI</h5>
+								<div class="widget__content">
+									<p>
+										Creator, developer, and the mind behind Dragon’s Den. Building tools, games, and communities for tabletop fans and creators alike.
+									</p>
+									<div class="info-box">
+										<div class="info-box__label">Socials Hub</div>
+										<div class="info-box__content"><a href="https://shadoweds.carrd.co/" target="_blank" rel="noopener">shadoweds.carrd.co</a></div>
+									</div>
+									<div class="info-box">
+										<div class="info-box__label">Get in touch</div>
+										<div class="info-box__content"><a href="mailto:inquiries@dragonsshadow.com">inquiries<span class="color-primary">@</span>dragonsshadow.com</a></div>
+									</div>
+								</div>
+							</section>
+							<!-- Widget: About Shadow / End -->
+						</div>
+						<div class="col-md-12 col-lg-6 col-xl-5 offset-xl-2 mt-5 mt-lg-0">
+							<!-- Widget: Shadow's Links -->
+							<section class="widget widget-contact-info">
+								<h5 class="widget__title">Shadow’s Links</h5>
+								<div class="widget__content">
+									<p>
+										Follow IShadowedI across the web — subscribe, watch live, and check out the latest projects.
+									</p>
+									<ul class="social-menu social-menu--default">
+										<li><a href="https://www.youtube.com/channel/UC6cBaDPwZoDH5oTpnMd3CRw" target="_blank" rel="noopener" data-social="youtube"></a></li>
+										<li><a href="https://www.twitch.tv/lshadowedl" target="_blank" rel="noopener" data-social="twitch"></a></li>
+										<li><a href="https://github.com/IShadowedI" target="_blank" rel="noopener" data-social="github"></a></li>
+										<li><a href="https://bsky.app/profile/ishadowedi.bsky.social" target="_blank" rel="noopener" data-social="bluesky"></a></li>
+										<li><a href="https://www.tiktok.com/@ishadowedi" target="_blank" rel="noopener" data-social="tiktok"></a></li>
+										<li><a href="https://www.curseforge.com/members/lshadowedl/projects" target="_blank" rel="noopener" data-social="curseforge"></a></li>
+									</ul>
+								</div>
+							</section>
+							<!-- Widget: Shadow's Links / End -->
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-md-12">
+							<!-- Widget: Partners Carousel -->
+							<section class="widget widget-partners-carousel">
+								<h5 class="widget__title">Sponsors & Partners</h5>
+								<div class="widget__content">
+									<ul>
+										<li>
+											<img src="../assets/img/samples/partner-carousel-img-01.png" alt="">
+										</li>
+										<li>
+											<img src="../assets/img/samples/partner-carousel-img-02.png" alt="">
+										</li>
+										<li>
+											<img src="../assets/img/samples/partner-carousel-img-03.png" alt="">
+										</li>
+										<li>
+											<img src="../assets/img/samples/partner-carousel-img-01.png" alt="">
+										</li>
+										<li>
+											<img src="../assets/img/samples/partner-carousel-img-02.png" alt="">
+										</li>
+										<li>
+											<img src="../assets/img/samples/partner-carousel-img-03.png" alt="">
+										</li>
+									</ul>
+								</div>
+							</section>
+							<!-- Widget: Partners Carousel / End -->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Menu Panel / End -->
+
+	</div>
+
+	<div class="preloader-overlay">
+		<div id="js-preloader" class="preloader">
+			<div class="preloader-inner fadeInUp">
+				<div class="pong-loader"></div>
+				<svg role="img" class="df-icon df-icon--preloader-arcade">
+					<use xlink:href="../assets/img/necromancers.svg#preloader-arcade"/>
+				</svg>
+			</div>
+		</div>
+	</div>
+
+	<!-- The cursor elements -->
+	<div class="df-custom-cursor-wrap">
+		<div id="df-custom-cursor"></div>
+	</div>
+
+	<!-- Javascript Files
+	================================================== -->
+	<!-- Core JS -->
+	<script src="../assets/vendor/jquery/jquery.min.js"></script>
+	<script src="../assets/vendor/jquery/jquery-migrate.min.js"></script>
+	<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+	<script src="../assets/js/core.js"></script>
+	
+	<!-- Vendor JS -->
+	
+	<!-- Template JS -->
+	<script src="../assets/js/init.js"></script>
+	<script src="../assets/js/custom.js"></script>
+	
+	<!-- Duotone SVG color filter -->
+	<svg xmlns="http://www.w3.org/2000/svg" class="svg-filters">
+		<filter id="duotone_base">
+			<feColorMatrix type="matrix" result="grayscale"
+				values="1 0 0 0 0
+								1 0 0 0 0
+								1 0 0 0 0
+								0 0 0 1 0" />
+			<feComponentTransfer color-interpolation-filters="sRGB" result="duotone_base_filter">
+				<feFuncR type="table" tableValues="0.082352941176471 0.419607843137255"></feFuncR>
+				<feFuncG type="table" tableValues="0.090196078431373 0.443137254901961"></feFuncG>
+				<feFuncB type="table" tableValues="0.125490196078431 0.6"></feFuncB>
+				<feFuncA type="table" tableValues="0 1"></feFuncA>
+			</feComponentTransfer>
+		</filter>
+	</svg>
+
+
+	<!-- Snipcart Container (must be before </body>) -->
+	<script>
+	  window.SnipcartSettings = {
+	    publicApiKey: "NTQ2YzQ4NzItYmZlOS00OWQyLWE3YWYtNTkyMmY2NzlhMzFhNjM5MTE2MzUwOTYzODMxMDQ4",
+	    loadStrategy: "on-user-interaction",
+	    modalStyle: "side",
+	    currency: "usd",
+	    version: "3.7.1"
+	  };
+	  (function(){var c,d;(d=(c=window.SnipcartSettings).version)!=null||(c.version="3.0");var s,S;(S=(s=window.SnipcartSettings).timeoutDuration)!=null||(s.timeoutDuration=2750);var l,p;(p=(l=window.SnipcartSettings).domain)!=null||(l.domain="cdn.snipcart.com");var w,u;(u=(w=window.SnipcartSettings).protocol)!=null||(w.protocol="https");var m,g;(g=(m=window.SnipcartSettings).loadCSS)!=null||(m.loadCSS=!0);var y=window.SnipcartSettings.version.includes("v3.0.0-ci")||window.SnipcartSettings.version!="3.0"&&window.SnipcartSettings.version.localeCompare("3.4.0",void 0,{numeric:!0,sensitivity:"base"})===-1,f=["focus","mouseover","touchmove","scroll","keydown"];window.LoadSnipcart=o;document.readyState==="loading"?document.addEventListener("DOMContentLoaded",r):r();function r(){window.SnipcartSettings.loadStrategy?window.SnipcartSettings.loadStrategy==="on-user-interaction"&&(f.forEach(function(t){return document.addEventListener(t,o)}),setTimeout(o,window.SnipcartSettings.timeoutDuration)):o()}var a=!1;function o(){if(a)return;a=!0;var t=document.getElementsByTagName("head")[0],n=document.createElement("script");n.src=window.SnipcartSettings.protocol+"://"+window.SnipcartSettings.domain+"/themes/v"+window.SnipcartSettings.version+"/default/snipcart.js";n.async=!0;t.appendChild(n);var i=document.createElement("link");i.rel="stylesheet";i.type="text/css";i.href=window.SnipcartSettings.protocol+"://"+window.SnipcartSettings.domain+"/themes/v"+window.SnipcartSettings.version+"/default/snipcart.css";t.appendChild(i)}})();
+	</script>
+</body>
+
+</html>
